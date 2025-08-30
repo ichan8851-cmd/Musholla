@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Musholla Al Hidayah – Perumahan Rumah Baru</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #0a5c3f;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    header img {
+      height: 50px;
+      margin-right: 12px;
+      opacity: 0;
+      transform: translateX(-50px);
+      animation: slideIn 1.5s forwards;
+    }
+    @keyframes slideIn {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: white;
+      transition: width 0.3s;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    .hero {
+      background: linear-gradient(rgba(10,92,63,0.7), rgba(10,92,63,0.7)), url('masjid.jpg') center/cover no-repeat;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+    .hero h1 {
+      font-size: 2.2em;
+      animation: zoomIn 1.5s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    footer {
+      background: #0a5c3f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .whatsapp {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: #25d366;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo Musholla" />
+    <h2>Musholla Al Hidayah – Perumahan Rumah Baru</h2>
+    <nav style="margin-left:auto;">
+      <a href="#tentang">Tentang</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Selamat Datang di Musholla Al Hidayah</h1>
+    <p>Jl. Lebung Permai, Perumahan Rumah Baru, Kel. Talang Kelapa, Kec. Alang-Alang Lebar, Palembang – SUMSEL</p>
+  </section>
+
+  <section id="tentang" class="section">
+    <h2>Tentang Musholla</h2>
+    <div class="card">
+      <p>Musholla Al Hidayah adalah pusat ibadah dan kegiatan keagamaan warga Perumahan Rumah Baru. 
+      Musholla ini menjadi tempat untuk shalat berjamaah, pengajian, kajian rutin, dan kegiatan sosial lainnya.</p>
+    </div>
+  </section>
+
+  <section id="agenda" class="section">
+    <h2>Agenda Terdekat</h2>
+    <div class="card">
+      <h3>📅 Peringatan Maulid Nabi Muhammad SAW 1447 H</h3>
+      <p><strong>Hari/Tanggal:</strong> Sabtu, 06 September 2025 / 1447 H</p>
+      <p><strong>Tempat:</strong> Musholla Al Hidayah – Perumahan Rumah Baru</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Kegiatan Rutin</h2>
+    <div class="card">
+      <ul>
+        <li>Shalat berjamaah 5 waktu</li>
+        <li>Pengajian anak-anak setiap sore</li>
+        <li>Kajian rutin bulanan</li>
+        <li>Pengajian Ibu-Ibu</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="kontak" class="section">
+    <h2>Kontak</h2>
+    <div class="card">
+      <p>📍 Jl. Lebung Permai, Perumahan Rumah Baru, Kelurahan Talang Kelapa, Kecamatan Alang-Alang Lebar, Palembang – SUMSEL</p>
+      <p>📞 0821-8086-3606 (Deki Fahrizal – Bendahara)</p>
+      <a class="whatsapp" href="https://wa.me/6282180863606" target="_blank">Chat WA Bendahara</a>
+      <p>📞 0852-6740-5123 (Muhammad Ikhsyan – Pengurus Musholla)</p>
+      <a class="whatsapp" href="https://wa.me/6285267405123" target="_blank">Chat WA Pengurus</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Musholla Al Hidayah – Perumahan Rumah Baru</p>
+  </footer>
+</body>
+</html>
